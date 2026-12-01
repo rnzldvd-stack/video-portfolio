@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renzl John David | Short-Form Video Editor</title>
+<style>
+:root{--bg:#f4f1ea;--ink:#1c1b19;--muted:#6b675e;--card:#fffdf8;--line:#ddd7ca;--accent:#c2410c;--ok:#166534}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:24px 16px 32px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;border-bottom:3px solid var(--ink);padding-bottom:16px}
+h1{font:700 clamp(40px,8vw,76px)/.95 Georgia,serif;margin:0;letter-spacing:-.02em}
+.role{font-size:20px;font-weight:600;color:var(--accent);margin-top:8px}
+.cta{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px}
+.cta:hover{background:var(--accent)}
+.avail{font:12px ui-monospace,Consolas,monospace;color:var(--ok);margin-bottom:8px;text-align:right}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}
+.skills span{background:#e7e0cf;padding:4px 12px;font-weight:600;font-size:13px}
+.pitch{max-width:640px;color:var(--muted);margin:0 0 24px}
+.note{background:#ece6d6;padding:8px 12px;font-size:13px;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
+.card.lead{border:2px solid var(--accent)}
+.card.lead .tag::before{content:"START HERE | ";color:var(--accent);font-weight:700}
+.pitch,.note,.meta{overflow-wrap:anywhere}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.grid{grid-template-columns:minmax(0,1fr)}}
+video{display:block;width:100%;aspect-ratio:9/16;background:#000}
+.meta{padding:12px}
+.meta h2{font-size:16px;margin:0 0 4px}
+.tag{font:12px ui-monospace,Consolas,monospace;color:var(--muted);margin-bottom:8px}
+dl{margin:0;font-size:13px}
+dt{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.05em;margin-top:8px}
+dd{margin:0}
+.how{margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;border-top:1px solid var(--line);padding-top:16px}
+.how h3{margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+.how p{margin:0;font-size:13px;color:var(--muted)}
+.hire{margin-top:32px;background:var(--ink);color:#fff;padding:24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
+.hire h2{margin:0;font:700 24px Georgia,serif}
+.hire a.cta{background:var(--accent)}
+footer{margin-top:16px;font-size:12px;color:var(--muted)}
+@media(max-width:560px){.avail{text-align:left}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="top">
+  <div>
+    <h1>Renzl John<br>David</h1>
+    <div class="role">Short-form video editor</div>
+  </div>
+  <div>
+    <div class="avail">AVAILABLE FOR FREELANCE | REMOTE | BATANGAS, PH</div>
+    <a class="cta" href="mailto:rnzldvd@gmail.com?subject=Video%20editing%20project">Hire me: rnzldvd@gmail.com</a>
+  </div>
+</div>
+
+<div class="skills"><span>Hooks</span><span>Captions</span><span>Repurposing long video</span><span>9:16 exports</span><span>Explainers</span></div>
+<p class="pitch">I turn scripts and long footage into vertical videos for Reels, TikTok and Shorts. I use Whisper, FFmpeg and AI tools to work fast, and I check every clip myself before delivery.</p>
+
+<div class="note">All videos are personal sample work, not paid client projects. Every file is vertical 1080 x 1920 MP4.</div>
+
+<div class="grid">
+
+  <div class="card lead">
+    <video controls preload="metadata" poster="samples/why-the-earth-would-fling-you-off-if-it-stopped.jpg" src="samples/why-the-earth-would-fling-you-off-if-it-stopped.mp4"></video>
+    <div class="meta"><h2>Why the Earth would fling you off</h2><div class="tag">33s | 9:16 | 2D explainer</div>
+    <dl><dt>Brief</dt><dd>A question-led science explainer for a short-form feed.</dd>
+    <dt>What I did</dt><dd>Question hook, bold highlighted captions, a live speed counter and voiceover, from research to render.</dd>
+    <dt>Tools</dt><dd>Explainer Studio 2D engine, AI-assisted.</dd></dl></div>
+  </div>
+
+  <div class="card">
+    <video controls preload="metadata" poster="samples/ocean-rise.jpg" src="samples/ocean-rise.mp4"></video>
+    <div class="meta"><h2>Ocean rise</h2><div class="tag">22s | 9:16 | 3D short</div>
+    <dl><dt>Brief</dt><dd>One idea in under 25 seconds.</dd>
+    <dt>What I did</dt><dd>Live gauge (time and sea level) with voiceover.</dd>
+    <dt>Tools</dt><dd>Explainer Studio 3D engine.</dd></dl></div>
+  </div>
+
+  <div class="card">
+    <video controls preload="metadata" poster="samples/earth-stops.jpg" src="samples/earth-stops.mp4"></video>
+    <div class="meta"><h2>Earth stops</h2><div class="tag">52s | 9:16 | 3D explainer</div>
+    <dl><dt>Brief</dt><dd>A "what if" story for a longer short.</dd>
+    <dt>What I did</dt><dd>Script, voiceover and 3D scenes, then render.</dd>
+    <dt>Tools</dt><dd>Explainer Studio 3D engine.</dd></dl></div>
+  </div>
+
+  <div class="card">
+    <video controls preload="metadata" poster="samples/solar-power.jpg" src="samples/solar-power.mp4"></video>
+    <div class="meta"><h2>Solar power</h2><div class="tag">14s | 9:16 | 3D short | no audio</div>
+    <dl><dt>Brief</dt><dd>A silent, sound-off-friendly explainer.</dd>
+    <dt>What I did</dt><dd>Numbered steps and on-screen text carry the story.</dd>
+    <dt>Tools</dt><dd>Explainer Studio 3D engine.</dd></dl></div>
+  </div>
+
+  <div class="card">
+    <video controls preload="metadata" poster="samples/humbler-2d-ad1.jpg" src="samples/humbler-2d-ad1.mp4"></video>
+    <div class="meta"><h2>Plastic-free challenge (spec ad)</h2><div class="tag">19s | 9:16 | 2D animated UGC spec ad</div>
+    <dl><dt>Brief</dt><dd>A 30-day testimonial ad for a made-up water bottle (spec, fictional product).</dd>
+    <dt>What I did</dt><dd>Animated host and props, hook in the first 3 seconds, day-by-day beats, kinetic captions with accent words, sound design, call-to-action end card.</dd>
+    <dt>Tools</dt><dd>Own 2D animation engine, AI voiceover, FFmpeg audio mix.</dd></dl></div>
+  </div>
+
+  <div class="card">
+    <video controls preload="metadata" poster="samples/humbler-2d-ad2.jpg" src="samples/humbler-2d-ad2.mp4"></video>
+    <div class="meta"><h2>Your bottle is lying (spec ad)</h2><div class="tag">19s | 9:16 | 2D animated UGC spec ad</div>
+    <dl><dt>Brief</dt><dd>A problem-and-solution ad for the same made-up bottle (spec, fictional product).</dd>
+    <dt>What I did</dt><dd>Bold-claim hook, melting-ice vs double-wall cutaway scenes, kinetic captions, sound design, closing offer.</dd>
+    <dt>Tools</dt><dd>Own 2D animation engine, AI voiceover, FFmpeg audio mix.</dd></dl></div>
+  </div>
+
+</div>
+
+<div class="how">
+  <div><h3>What I do</h3><p>Vertical edits with strong openings, clean captions and platform-ready exports. Long video cut into short clips.</p></div>
+  <div><h3>How I work</h3><p>Whisper transcription, FFmpeg and AI tools, plus a human check on every clip. Clear updates and deadlines are my day job (airline operations).</p></div>
+  <div><h3>Coming soon</h3><p>Gaming clips, shared privately on request.</p></div>
+</div>
+
+<div class="hire">
+  <h2>Need short-form edits? Send me a clip.</h2>
+  <a class="cta" href="mailto:rnzldvd@gmail.com?subject=Video%20editing%20project">rnzldvd@gmail.com</a>
+</div>
+
+<footer>Sample and spec work. linkedin.com/in/renzl-john-david</footer>
+</div>
+</body>
+</html>
