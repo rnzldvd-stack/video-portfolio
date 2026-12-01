@@ -4,31 +4,38 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Renzl John David | Short-Form Video Editor</title>
+<meta name="description" content="Short-form video editor for ads, explainers and clips. Vertical 9:16 edits with strong hooks and clean captions.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Renzl John David | Short-Form Video Editor">
+<meta property="og:description" content="Vertical edits with a hook in the first 3 seconds, clean captions and platform-ready exports.">
+<meta property="og:image" content="https://rnzldvd-stack.github.io/video-portfolio/samples/humbler-2d-ad1.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <style>
-:root{--bg:#f4f1ea;--ink:#1c1b19;--muted:#6b675e;--card:#fffdf8;--line:#ddd7ca;--accent:#c2410c;--ok:#166534}
+:root{--bg:#f6f6f4;--ink:#141414;--muted:#5f5f5a;--card:#fff;--line:#dcdcd6;--chip:#ebebe6;--accent:#0f766e;--ok:#166534}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif}
 .wrap{max-width:1040px;margin:0 auto;padding:24px 16px 32px}
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;border-bottom:3px solid var(--ink);padding-bottom:16px}
-h1{font:700 clamp(40px,8vw,76px)/.95 Georgia,serif;margin:0;letter-spacing:-.02em}
-.role{font-size:20px;font-weight:600;color:var(--accent);margin-top:8px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.name{font-weight:700;font-size:15px;letter-spacing:.01em}
+.avail{font:12px ui-monospace,Consolas,monospace;color:var(--ok)}
+h1{font:700 clamp(28px,5vw,48px)/1.08 "Segoe UI",system-ui,sans-serif;letter-spacing:-.02em;margin:32px 0 12px;max-width:760px}
+.pitch{max-width:640px;color:var(--muted);margin:0 0 16px}
 .cta{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px}
-.cta:hover{background:var(--accent)}
-.avail{font:12px ui-monospace,Consolas,monospace;color:var(--ok);margin-bottom:8px;text-align:right}
-.skills{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}
-.skills span{background:#e7e0cf;padding:4px 12px;font-weight:600;font-size:13px}
-.pitch{max-width:640px;color:var(--muted);margin:0 0 24px}
-.note{background:#ece6d6;padding:8px 12px;font-size:13px;margin-bottom:24px}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.cta:hover,.cta:focus-visible{background:var(--accent)}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 8px}
+.skills span{background:var(--chip);padding:4px 12px;font-weight:600;font-size:13px}
+.note{font-size:13px;color:var(--muted);margin:0 0 32px}
+h2.sec{font:700 12px ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:32px 0 12px}
+.grid{display:grid;gap:16px}
+.ads{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px}
+.expl{grid-template-columns:repeat(4,minmax(0,1fr))}
 .card{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
-.card.lead{border:2px solid var(--accent)}
-.card.lead .tag::before{content:"START HERE | ";color:var(--accent);font-weight:700}
-.pitch,.note,.meta{overflow-wrap:anywhere}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.expl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.ads,.expl{grid-template-columns:minmax(0,1fr)}}
 video{display:block;width:100%;aspect-ratio:9/16;background:#000}
-.meta{padding:12px}
-.meta h2{font-size:16px;margin:0 0 4px}
+.meta{padding:12px;overflow-wrap:anywhere}
+.meta h3{font-size:16px;margin:0 0 4px}
+.ads .meta h3{font-size:18px}
 .tag{font:12px ui-monospace,Consolas,monospace;color:var(--muted);margin-bottom:8px}
 dl{margin:0;font-size:13px}
 dt{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.05em;margin-top:8px}
@@ -37,68 +44,33 @@ dd{margin:0}
 .how h3{margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
 .how p{margin:0;font-size:13px;color:var(--muted)}
 .hire{margin-top:32px;background:var(--ink);color:#fff;padding:24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
-.hire h2{margin:0;font:700 24px Georgia,serif}
-.hire a.cta{background:var(--accent)}
+.hire h2{margin:0;font-size:22px}
+.hire a.cta{background:#fff;color:var(--ink)}
+.hire a.cta:hover,.hire a.cta:focus-visible{background:var(--accent);color:#fff}
 footer{margin-top:16px;font-size:12px;color:var(--muted)}
-@media(max-width:560px){.avail{text-align:left}}
 </style>
 </head>
 <body>
 <div class="wrap">
 
 <div class="top">
-  <div>
-    <h1>Renzl John<br>David</h1>
-    <div class="role">Short-form video editor</div>
-  </div>
-  <div>
-    <div class="avail">AVAILABLE FOR FREELANCE | REMOTE | BATANGAS, PH</div>
-    <a class="cta" href="mailto:rnzldvd@gmail.com?subject=Video%20editing%20project">Hire me: rnzldvd@gmail.com</a>
-  </div>
+  <div class="name">Renzl John David</div>
+  <div class="avail">AVAILABLE FOR FREELANCE | REMOTE | BATANGAS, PH</div>
 </div>
 
-<div class="skills"><span>Hooks</span><span>Captions</span><span>Repurposing long video</span><span>9:16 exports</span><span>Explainers</span></div>
-<p class="pitch">I turn scripts and long footage into vertical videos for Reels, TikTok and Shorts. I use Whisper, FFmpeg and AI tools to work fast, and I check every clip myself before delivery.</p>
+<h1>Short-form video editor for ads, explainers and clips</h1>
+<p class="pitch">Vertical edits with a hook in the first 3 seconds, clean captions and platform-ready exports for Reels, TikTok and Shorts. I check every clip myself before delivery.</p>
+<a class="cta" href="mailto:rnzldvd@gmail.com?subject=Video%20editing%20project">Hire me: rnzldvd@gmail.com</a>
 
-<div class="note">All videos are personal sample work, not paid client projects. Every file is vertical 1080 x 1920 MP4.</div>
+<div class="skills"><span>Premiere Pro</span><span>CapCut</span><span>Canva</span><span>Whisper</span><span>FFmpeg</span><span>Hooks</span><span>Captions</span><span>Long video to short clips</span></div>
+<p class="note">All videos are personal sample work, not paid client projects. Every file is vertical 1080 x 1920 MP4.</p>
 
-<div class="grid">
-
-  <div class="card lead">
-    <video controls preload="metadata" poster="samples/why-the-earth-would-fling-you-off-if-it-stopped.jpg" src="samples/why-the-earth-would-fling-you-off-if-it-stopped.mp4"></video>
-    <div class="meta"><h2>Why the Earth would fling you off</h2><div class="tag">33s | 9:16 | 2D explainer</div>
-    <dl><dt>Brief</dt><dd>A question-led science explainer for a short-form feed.</dd>
-    <dt>What I did</dt><dd>Question hook, bold highlighted captions, a live speed counter and voiceover, from research to render.</dd>
-    <dt>Tools</dt><dd>Explainer Studio 2D engine, AI-assisted.</dd></dl></div>
-  </div>
-
-  <div class="card">
-    <video controls preload="metadata" poster="samples/ocean-rise.jpg" src="samples/ocean-rise.mp4"></video>
-    <div class="meta"><h2>Ocean rise</h2><div class="tag">22s | 9:16 | 3D short</div>
-    <dl><dt>Brief</dt><dd>One idea in under 25 seconds.</dd>
-    <dt>What I did</dt><dd>Live gauge (time and sea level) with voiceover.</dd>
-    <dt>Tools</dt><dd>Explainer Studio 3D engine.</dd></dl></div>
-  </div>
-
-  <div class="card">
-    <video controls preload="metadata" poster="samples/earth-stops.jpg" src="samples/earth-stops.mp4"></video>
-    <div class="meta"><h2>Earth stops</h2><div class="tag">52s | 9:16 | 3D explainer</div>
-    <dl><dt>Brief</dt><dd>A "what if" story for a longer short.</dd>
-    <dt>What I did</dt><dd>Script, voiceover and 3D scenes, then render.</dd>
-    <dt>Tools</dt><dd>Explainer Studio 3D engine.</dd></dl></div>
-  </div>
-
-  <div class="card">
-    <video controls preload="metadata" poster="samples/solar-power.jpg" src="samples/solar-power.mp4"></video>
-    <div class="meta"><h2>Solar power</h2><div class="tag">14s | 9:16 | 3D short | no audio</div>
-    <dl><dt>Brief</dt><dd>A silent, sound-off-friendly explainer.</dd>
-    <dt>What I did</dt><dd>Numbered steps and on-screen text carry the story.</dd>
-    <dt>Tools</dt><dd>Explainer Studio 3D engine.</dd></dl></div>
-  </div>
+<h2 class="sec">Spec ads</h2>
+<div class="grid ads">
 
   <div class="card">
     <video controls preload="metadata" poster="samples/humbler-2d-ad1.jpg" src="samples/humbler-2d-ad1.mp4"></video>
-    <div class="meta"><h2>Plastic-free challenge (spec ad)</h2><div class="tag">19s | 9:16 | 2D animated UGC spec ad</div>
+    <div class="meta"><h3>Plastic-free challenge</h3><div class="tag">19s | 9:16 | 2D animated UGC spec ad</div>
     <dl><dt>Brief</dt><dd>A 30-day testimonial ad for a made-up water bottle (spec, fictional product).</dd>
     <dt>What I did</dt><dd>Animated host and props, hook in the first 3 seconds, day-by-day beats, kinetic captions with accent words, sound design, call-to-action end card.</dd>
     <dt>Tools</dt><dd>Own 2D animation engine, AI voiceover, FFmpeg audio mix.</dd></dl></div>
@@ -106,7 +78,7 @@ footer{margin-top:16px;font-size:12px;color:var(--muted)}
 
   <div class="card">
     <video controls preload="metadata" poster="samples/humbler-2d-ad2.jpg" src="samples/humbler-2d-ad2.mp4"></video>
-    <div class="meta"><h2>Your bottle is lying (spec ad)</h2><div class="tag">19s | 9:16 | 2D animated UGC spec ad</div>
+    <div class="meta"><h3>Your bottle is lying</h3><div class="tag">19s | 9:16 | 2D animated UGC spec ad</div>
     <dl><dt>Brief</dt><dd>A problem-and-solution ad for the same made-up bottle (spec, fictional product).</dd>
     <dt>What I did</dt><dd>Bold-claim hook, melting-ice vs double-wall cutaway scenes, kinetic captions, sound design, closing offer.</dd>
     <dt>Tools</dt><dd>Own 2D animation engine, AI voiceover, FFmpeg audio mix.</dd></dl></div>
@@ -114,10 +86,47 @@ footer{margin-top:16px;font-size:12px;color:var(--muted)}
 
 </div>
 
+<h2 class="sec">Explainers</h2>
+<div class="grid expl">
+
+  <div class="card">
+    <video controls preload="metadata" poster="samples/why-the-earth-would-fling-you-off-if-it-stopped.jpg" src="samples/why-the-earth-would-fling-you-off-if-it-stopped.mp4"></video>
+    <div class="meta"><h3>Why the Earth would fling you off</h3><div class="tag">33s | 9:16 | 2D explainer</div>
+    <dl><dt>Brief</dt><dd>A question-led science explainer for a short-form feed.</dd>
+    <dt>What I did</dt><dd>Question hook, bold highlighted captions, a live speed counter and voiceover, from research to render.</dd>
+    <dt>Tools</dt><dd>Explainer Studio 2D engine, AI-assisted.</dd></dl></div>
+  </div>
+
+  <div class="card">
+    <video controls preload="metadata" poster="samples/ocean-rise.jpg" src="samples/ocean-rise.mp4"></video>
+    <div class="meta"><h3>Ocean rise</h3><div class="tag">22s | 9:16 | 3D short</div>
+    <dl><dt>Brief</dt><dd>One idea in under 25 seconds.</dd>
+    <dt>What I did</dt><dd>Live gauge (time and sea level) with voiceover.</dd>
+    <dt>Tools</dt><dd>Explainer Studio 3D engine.</dd></dl></div>
+  </div>
+
+  <div class="card">
+    <video controls preload="metadata" poster="samples/earth-stops.jpg" src="samples/earth-stops.mp4"></video>
+    <div class="meta"><h3>Earth stops</h3><div class="tag">52s | 9:16 | 3D explainer</div>
+    <dl><dt>Brief</dt><dd>A "what if" story for a longer short.</dd>
+    <dt>What I did</dt><dd>Script, voiceover and 3D scenes, then render.</dd>
+    <dt>Tools</dt><dd>Explainer Studio 3D engine.</dd></dl></div>
+  </div>
+
+  <div class="card">
+    <video controls preload="metadata" poster="samples/solar-power.jpg" src="samples/solar-power.mp4"></video>
+    <div class="meta"><h3>Solar power</h3><div class="tag">14s | 9:16 | 3D short | no audio</div>
+    <dl><dt>Brief</dt><dd>A silent, sound-off-friendly explainer.</dd>
+    <dt>What I did</dt><dd>Numbered steps and on-screen text carry the story.</dd>
+    <dt>Tools</dt><dd>Explainer Studio 3D engine.</dd></dl></div>
+  </div>
+
+</div>
+
 <div class="how">
   <div><h3>What I do</h3><p>Vertical edits with strong openings, clean captions and platform-ready exports. Long video cut into short clips.</p></div>
-  <div><h3>How I work</h3><p>Whisper transcription, FFmpeg and AI tools, plus a human check on every clip. Clear updates and deadlines are my day job (airline operations).</p></div>
-  <div><h3>Coming soon</h3><p>Gaming clips, shared privately on request.</p></div>
+  <div><h3>How I work</h3><p>Premiere Pro and CapCut for cutting, Whisper and FFmpeg for captions and audio, plus a human check on every clip. Clear updates and deadlines are my day job (airline operations).</p></div>
+  <div><h3>Gaming edits</h3><p>Available on request. Gaming samples are shared privately.</p></div>
 </div>
 
 <div class="hire">
