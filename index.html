@@ -11,21 +11,24 @@
 <meta property="og:image" content="https://rnzldvd-stack.github.io/video-portfolio/samples/humbler-2d-ad1.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-:root{--bg:#f6f6f4;--ink:#141414;--muted:#5f5f5a;--card:#fff;--line:#dcdcd6;--chip:#ebebe6;--accent:#0f766e;--ok:#166534}
+@font-face{font-family:"Bricolage Grotesque";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/bricolage-grotesque-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Bricolage Grotesque";font-weight:700;font-style:normal;font-display:swap;src:url(fonts/bricolage-grotesque-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2")}
+:root{--sans:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;--bg:#f6f6f4;--ink:#141414;--muted:#5f5f5a;--card:#fff;--line:#dcdcd6;--chip:#ebebe6;--accent:#0f766e;--ok:#166534}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans)}
 .wrap{max-width:1040px;margin:0 auto;padding:24px 16px 32px}
 .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:12px}
 .name{font-weight:700;font-size:15px;letter-spacing:.01em}
-.avail{font:12px ui-monospace,Consolas,monospace;color:var(--ok)}
-h1{font:700 clamp(28px,5vw,48px)/1.08 "Segoe UI",system-ui,sans-serif;letter-spacing:-.02em;margin:32px 0 12px;max-width:760px}
+.avail{font:12px var(--mono);color:var(--ok)}
+h1{font:700 clamp(32px,6vw,60px)/1.02 var(--sans);letter-spacing:-.035em;margin:32px 0 12px;max-width:760px}
 .pitch{max-width:640px;color:var(--muted);margin:0 0 16px}
 .cta{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px}
 .cta:hover,.cta:focus-visible{background:var(--accent)}
 .skills{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 8px}
 .skills span{background:var(--chip);padding:4px 12px;font-weight:600;font-size:13px}
 .note{font-size:13px;color:var(--muted);margin:0 0 32px}
-h2.sec{font:700 12px ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:32px 0 12px}
+h2.sec{font:400 12px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:32px 0 12px}
 .grid{display:grid;gap:16px}
 .ads{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px}
 .expl{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -36,7 +39,7 @@ video{display:block;width:100%;aspect-ratio:9/16;background:#000}
 .meta{padding:12px;overflow-wrap:anywhere}
 .meta h3{font-size:16px;margin:0 0 4px}
 .ads .meta h3{font-size:18px}
-.tag{font:12px ui-monospace,Consolas,monospace;color:var(--muted);margin-bottom:8px}
+.tag{font:12px var(--mono);color:var(--muted);margin-bottom:8px}
 dl{margin:0;font-size:13px}
 dt{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.05em;margin-top:8px}
 dd{margin:0}
