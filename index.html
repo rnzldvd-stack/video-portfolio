@@ -19,166 +19,193 @@
 --bg:#f4f4f1;--panel:#fff;--panel2:#ececE8;--line:#d9d9d2;--ink:#151515;--muted:#5d5d57;--accent:#0f766e;--ok:#166534;--ok-bg:#e3f3e8;--info:#1d4f91;--info-bg:#e6eef9}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1013;--panel:#17191e;--panel2:#1e2128;--line:#2b2f38;--ink:#e8e9ec;--muted:#a3a9b4;--accent:#3ecfb8;--ok:#4ade80;--ok-bg:#12351f;--info:#8db8f5;--info-bg:#1c2b4d}}
 :root[data-theme=dark]{--bg:#0f1013;--panel:#17191e;--panel2:#1e2128;--line:#2b2f38;--ink:#e8e9ec;--muted:#a3a9b4;--accent:#3ecfb8;--ok:#4ade80;--ok-bg:#12351f;--info:#8db8f5;--info-bg:#1c2b4d}
-.top{position:sticky;top:0;z-index:5;background:var(--bg)}
-.tbtn{font:12px var(--mono);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:3px 8px;cursor:pointer}
-.tbtn:hover,.tbtn:focus-visible{border-color:var(--accent)}
-.filters{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 0}
-.filters .tbtn[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.hook{position:relative;height:6px;background:var(--panel2);border-radius:3px;margin:0 0 8px;overflow:hidden}
-.hook i{position:absolute;left:0;top:0;bottom:0;width:15.8%;background:var(--accent)}
-.hookl{font:11px var(--mono);color:var(--muted);margin:0 0 4px;display:flex;justify-content:space-between}
-.card.sel{outline:2px solid var(--accent);outline-offset:1px}
-.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);font:12px var(--mono);padding:8px 14px;border-radius:6px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:10}
-.toast.on{opacity:1}
-kbd{font:11px var(--mono);border:1px solid var(--line);border-radius:3px;padding:0 4px;background:var(--panel)}
-.hide{display:none!important}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans)}
-.wrap{max-width:1080px;margin:0 auto;padding:16px 16px 32px}
-.mono{font-family:var(--mono)}
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding-bottom:12px}
-.name{font-weight:700}
-.pill{display:inline-block;font:12px var(--mono);padding:2px 8px;border-radius:4px;white-space:nowrap}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 48px}
+
+/* header: identity left, status + controls right, one baseline */
+.top{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.name{font-weight:700;font-size:16px}
+.top .r{display:flex;align-items:center;gap:8px}
+.pill{display:inline-block;font:12px/1.4 var(--mono);padding:2px 8px;border-radius:4px;white-space:nowrap}
 .pill.ok{color:var(--ok);background:var(--ok-bg)}
 .pill.info{color:var(--info);background:var(--info-bg)}
-h1{font:700 clamp(30px,5.5vw,56px)/1.02 var(--sans);letter-spacing:-.035em;margin:24px 0 12px;max-width:780px}
-.pitch{max-width:640px;color:var(--muted);margin:0 0 16px}
-.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.cta{display:inline-block;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;padding:10px 16px;border-radius:6px}
+.tbtn{font:12px var(--mono);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:3px 8px;cursor:pointer}
+.tbtn:hover,.tbtn:focus-visible{border-color:var(--accent)}
+
+/* hero: message left (the point), spec sheet right (the proof) */
+.hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:32px;align-items:end;padding:48px 0 32px}
+h1{font:700 clamp(32px,5.4vw,60px)/1 var(--sans);letter-spacing:-.035em;margin:0 0 16px}
+.pitch{font-size:18px;line-height:1.45;color:var(--muted);margin:0 0 24px;max-width:540px}
+.cta{display:inline-block;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;padding:12px 20px;border-radius:6px}
 .cta:hover,.cta:focus-visible{background:var(--accent);color:#fff}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:24px 0 8px}
-.stat{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:8px 12px}
-.stat span{display:block;font-size:11px;color:var(--muted)}
-.stat b{font:400 16px var(--mono)}
-.tools{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px}
+.sheet{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px}
+.lbl{font:11px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 8px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;margin:0 0 16px}
+.stat span{display:block;font-size:12px;color:var(--muted)}
+.stat b{font:400 18px var(--mono)}
+.tools{display:flex;flex-wrap:wrap;gap:4px;margin:0}
 .tools span{font:12px var(--mono);background:var(--panel2);border-radius:4px;padding:2px 8px}
-.note{font-size:13px;color:var(--muted);margin:8px 0 0}
-h2.sec{display:flex;align-items:center;gap:8px;font:400 12px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:28px 0 8px}
-h2.sec::after{content:"";flex:1;height:1px;background:var(--line)}
-.grid{display:grid;gap:12px}
-.ads{grid-template-columns:repeat(2,minmax(0,1fr));max-width:780px}
+.disc{font-size:13px;color:var(--muted);margin:16px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+
+/* work: toolbar owns the filters and key hints, then labelled groups */
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.filters{display:flex;gap:4px}
+.filters .tbtn[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.keys{font:12px var(--mono);color:var(--muted)}
+kbd{font:11px var(--mono);border:1px solid var(--line);border-radius:3px;padding:0 4px;background:var(--panel)}
+h2.sec{display:flex;justify-content:space-between;align-items:baseline;font:400 12px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:32px 0 16px}
+h2.sec em{font-style:normal}
+.grid{display:grid;gap:16px}
+.ads{grid-template-columns:repeat(2,minmax(0,1fr));max-width:800px}
 .expl{grid-template-columns:repeat(4,minmax(0,1fr))}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
-@media(max-width:900px){.expl{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.ads,.expl{grid-template-columns:minmax(0,1fr)}}
+.card.sel{outline:2px solid var(--accent);outline-offset:2px}
 video{display:block;width:100%;aspect-ratio:9/16;background:#000}
-.meta{padding:10px 12px 12px;overflow-wrap:anywhere}
-.meta h3{font-size:16px;margin:0 0 6px;line-height:1.25}
-.spec{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font:12px var(--mono);color:var(--muted);margin:0 0 8px}
-.spec dt{color:var(--muted)}
-.spec dd{margin:0;color:var(--ink)}
-.meta p{margin:0 0 4px;font-size:13px}
-.meta p b{font:11px var(--mono);text-transform:uppercase;color:var(--muted);font-weight:400;margin-right:4px}
-.how{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
-.how div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px}
-.how h3{margin:0 0 4px;font:400 12px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.how p{margin:0;font-size:13px}
-.hire{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
-.hire h2{margin:0;font-size:20px}
-footer{margin-top:12px;font:12px var(--mono);color:var(--muted)}
+.meta{padding:16px;overflow-wrap:anywhere;display:flex;flex-direction:column;gap:8px}
+.meta h3{font-size:18px;line-height:1.2;margin:0}
+.expl .meta{padding:12px;gap:8px}
+.expl .meta h3{font-size:16px}
+.line{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font:12px var(--mono);color:var(--muted)}
+.hookl{display:flex;justify-content:space-between;font:11px var(--mono);color:var(--muted);margin-bottom:4px}
+.hook{position:relative;height:6px;background:var(--panel2);border-radius:3px;overflow:hidden}
+.hook i{position:absolute;left:0;top:0;bottom:0;width:15.8%;background:var(--accent)}
+.brief{margin:0;font-size:15px;line-height:1.4}
+.det{display:grid;grid-template-columns:44px 1fr;gap:4px 8px;margin:0;padding-top:8px;border-top:1px solid var(--line);font-size:13px;line-height:1.4;color:var(--muted)}
+.det dt{font:11px/1.6 var(--mono);text-transform:uppercase;letter-spacing:.04em}
+.det dd{margin:0}
+
+/* closing: how I work (supporting), then the ask */
+.how{margin-top:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.how h3{margin:0 0 8px;font:11px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.how p{margin:0;font-size:14px}
+.hire{margin-top:48px;border-top:1px solid var(--line);padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
+.hire h2{margin:0;font:700 clamp(22px,3.5vw,32px)/1.1 var(--sans);letter-spacing:-.02em}
+footer{margin-top:24px;font:12px var(--mono);color:var(--muted)}
+
+.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);font:12px var(--mono);padding:8px 16px;border-radius:6px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:10}
+.toast.on{opacity:1}
+.hide{display:none!important}
+
+@media(max-width:900px){.expl{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:minmax(0,1fr);align-items:start;padding-top:32px}}
+@media(max-width:560px){.ads,.expl{grid-template-columns:minmax(0,1fr)}.top .pill{display:none}.keys{display:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
 
-<div class="top">
+<header class="top">
   <div class="name">Renzl John David</div>
-  <span class="pill ok">AVAILABLE | FREELANCE | REMOTE | BATANGAS, PH</span>
-  <button class="tbtn" id="theme" type="button" aria-label="Toggle light and dark theme">theme</button>
+  <div class="r"><span class="pill ok">AVAILABLE | REMOTE | BATANGAS, PH</span><button class="tbtn" id="theme" type="button" aria-label="Toggle light and dark theme">theme</button></div>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Short-form video editor for ads, explainers and clips</h1>
+    <p class="pitch">Vertical edits with a hook in the first 3 seconds, clean captions and platform-ready exports for Reels, TikTok and Shorts.</p>
+    <a class="cta" href="mailto:rnzldvd@gmail.com?subject=Video%20editing%20project">Hire me: rnzldvd@gmail.com</a>
+  </div>
+  <aside class="sheet" aria-label="Spec sheet">
+    <p class="lbl">Spec sheet</p>
+    <div class="stats">
+      <div class="stat"><span>Videos</span><b>6</b></div>
+      <div class="stat"><span>Format</span><b>9:16</b></div>
+      <div class="stat"><span>Resolution</span><b>1080x1920</b></div>
+      <div class="stat"><span>Length</span><b>14-52s</b></div>
+    </div>
+    <p class="lbl">Tools</p>
+    <div class="tools"><span>Premiere Pro</span><span>CapCut</span><span>Canva</span><span>Whisper</span><span>FFmpeg</span></div>
+    <p class="disc">Every video here is a personal sample or spec ad, not a paid client project.</p>
+  </aside>
+</section>
+
+<div class="bar">
+  <div class="filters" role="group" aria-label="Filter videos"><button class="tbtn" data-f="all" aria-pressed="true">all</button><button class="tbtn" data-f="ads" aria-pressed="false">spec ads</button><button class="tbtn" data-f="expl" aria-pressed="false">explainers</button></div>
+  <div class="keys"><kbd>J</kbd> <kbd>K</kbd> next / prev &nbsp; <kbd>Space</kbd> play</div>
 </div>
 
-<h1>Short-form video editor for ads, explainers and clips</h1>
-<p class="pitch">Vertical edits with a hook in the first 3 seconds, clean captions and platform-ready exports for Reels, TikTok and Shorts. I check every clip myself before delivery.</p>
-<div class="row">
-  <a class="cta" href="mailto:rnzldvd@gmail.com?subject=Video%20editing%20project">Hire me: rnzldvd@gmail.com</a>
-  <span class="pill info">ALL WORK = PERSONAL SAMPLES, NOT PAID CLIENT PROJECTS</span>
-</div>
-
-<div class="stats">
-  <div class="stat"><span>Videos</span><b>6</b></div>
-  <div class="stat"><span>Format</span><b>9:16</b></div>
-  <div class="stat"><span>Resolution</span><b>1080x1920</b></div>
-  <div class="stat"><span>Length</span><b>14-52s</b></div>
-</div>
-<div class="filters" role="group" aria-label="Filter videos"><button class="tbtn" data-f="all" aria-pressed="true">all</button><button class="tbtn" data-f="ads" aria-pressed="false">spec ads</button><button class="tbtn" data-f="expl" aria-pressed="false">explainers</button><span class="note mono" style="margin:0 0 0 8px"><kbd>J</kbd> <kbd>K</kbd> next / prev &nbsp; <kbd>Space</kbd> play</span></div>
-<div class="tools"><span>Premiere Pro</span><span>CapCut</span><span>Canva</span><span>Whisper</span><span>FFmpeg</span><span>Hooks</span><span>Captions</span><span>Long video to clips</span></div>
-
-<h2 class="sec">Spec ads</h2>
+<h2 class="sec"><span>Spec ads</span><em>2</em></h2>
 <div class="grid ads">
 
   <div class="card">
     <video controls preload="metadata" poster="samples/humbler-2d-ad1.jpg" src="samples/humbler-2d-ad1.mp4"></video>
-    <div class="meta"><h3>Plastic-free challenge</h3>
-    <div class="hookl"><span>hook 0-3s</span><span>19s</span></div><div class="hook"><i></i></div>
-    <dl class="spec"><dt>len</dt><dd>19s</dd><dt>type</dt><dd><span class="pill info">SPEC AD</span> 2D animated UGC</dd></dl>
-    <p><b>Brief</b>A 30-day testimonial ad for a made-up water bottle (fictional product).</p>
-    <p><b>Did</b>Animated host and props, hook in the first 3 seconds, day-by-day beats, kinetic captions with accent words, sound design, call-to-action end card.</p>
-    <p><b>Tools</b>Own 2D animation engine, AI voiceover, FFmpeg audio mix.</p></div>
+    <div class="meta">
+      <h3>Plastic-free challenge</h3>
+      <div class="line"><span class="pill info">SPEC AD</span><span>19s</span><span>2D animated UGC</span></div>
+      <div><div class="hookl"><span>hook 0-3s</span><span>19s</span></div><div class="hook"><i></i></div></div>
+      <p class="brief">A 30-day testimonial ad for a made-up water bottle (fictional product).</p>
+      <dl class="det"><dt>Did</dt><dd>Animated host and props, day-by-day beats, kinetic captions with accent words, sound design, call-to-action end card.</dd><dt>Tools</dt><dd>Own 2D animation engine, AI voiceover, FFmpeg audio mix.</dd></dl>
+    </div>
   </div>
 
   <div class="card">
     <video controls preload="metadata" poster="samples/humbler-2d-ad2.jpg" src="samples/humbler-2d-ad2.mp4"></video>
-    <div class="meta"><h3>Your bottle is lying</h3>
-    <div class="hookl"><span>hook 0-3s</span><span>19s</span></div><div class="hook"><i></i></div>
-    <dl class="spec"><dt>len</dt><dd>19s</dd><dt>type</dt><dd><span class="pill info">SPEC AD</span> 2D animated UGC</dd></dl>
-    <p><b>Brief</b>A problem-and-solution ad for the same made-up bottle (fictional product).</p>
-    <p><b>Did</b>Bold-claim hook, melting-ice vs double-wall cutaway scenes, kinetic captions, sound design, closing offer.</p>
-    <p><b>Tools</b>Own 2D animation engine, AI voiceover, FFmpeg audio mix.</p></div>
+    <div class="meta">
+      <h3>Your bottle is lying</h3>
+      <div class="line"><span class="pill info">SPEC AD</span><span>19s</span><span>2D animated UGC</span></div>
+      <div><div class="hookl"><span>hook 0-3s</span><span>19s</span></div><div class="hook"><i></i></div></div>
+      <p class="brief">A problem-and-solution ad for the same made-up bottle (fictional product).</p>
+      <dl class="det"><dt>Did</dt><dd>Bold-claim hook, melting-ice vs double-wall cutaway scenes, kinetic captions, sound design, closing offer.</dd><dt>Tools</dt><dd>Own 2D animation engine, AI voiceover, FFmpeg audio mix.</dd></dl>
+    </div>
   </div>
 
 </div>
 
-<h2 class="sec">Explainers</h2>
+<h2 class="sec"><span>Explainers</span><em>4</em></h2>
 <div class="grid expl">
 
   <div class="card">
     <video controls preload="metadata" poster="samples/why-the-earth-would-fling-you-off-if-it-stopped.jpg" src="samples/why-the-earth-would-fling-you-off-if-it-stopped.mp4"></video>
-    <div class="meta"><h3>Why the Earth would fling you off</h3>
-    <dl class="spec"><dt>len</dt><dd>33s</dd><dt>type</dt><dd>2D explainer</dd></dl>
-    <p><b>Brief</b>A question-led science explainer for a short-form feed.</p>
-    <p><b>Did</b>Question hook, bold highlighted captions, a live speed counter and voiceover, research to render.</p>
-    <p><b>Tools</b>Explainer Studio 2D engine, AI-assisted.</p></div>
+    <div class="meta">
+      <h3>Why the Earth would fling you off</h3>
+      <div class="line"><span>33s</span><span>2D explainer</span></div>
+      <p class="brief">A question-led science explainer for a short-form feed.</p>
+      <dl class="det"><dt>Did</dt><dd>Question hook, highlighted captions, live speed counter, voiceover.</dd><dt>Tools</dt><dd>Explainer Studio 2D, AI-assisted.</dd></dl>
+    </div>
   </div>
 
   <div class="card">
     <video controls preload="metadata" poster="samples/ocean-rise.jpg" src="samples/ocean-rise.mp4"></video>
-    <div class="meta"><h3>Ocean rise</h3>
-    <dl class="spec"><dt>len</dt><dd>22s</dd><dt>type</dt><dd>3D short</dd></dl>
-    <p><b>Brief</b>One idea in under 25 seconds.</p>
-    <p><b>Did</b>Live gauge (time and sea level) with voiceover.</p>
-    <p><b>Tools</b>Explainer Studio 3D engine.</p></div>
+    <div class="meta">
+      <h3>Ocean rise</h3>
+      <div class="line"><span>22s</span><span>3D short</span></div>
+      <p class="brief">One idea in under 25 seconds.</p>
+      <dl class="det"><dt>Did</dt><dd>Live gauge (time and sea level) with voiceover.</dd><dt>Tools</dt><dd>Explainer Studio 3D.</dd></dl>
+    </div>
   </div>
 
   <div class="card">
     <video controls preload="metadata" poster="samples/earth-stops.jpg" src="samples/earth-stops.mp4"></video>
-    <div class="meta"><h3>Earth stops</h3>
-    <dl class="spec"><dt>len</dt><dd>52s</dd><dt>type</dt><dd>3D explainer</dd></dl>
-    <p><b>Brief</b>A "what if" story for a longer short.</p>
-    <p><b>Did</b>Script, voiceover and 3D scenes, then render.</p>
-    <p><b>Tools</b>Explainer Studio 3D engine.</p></div>
+    <div class="meta">
+      <h3>Earth stops</h3>
+      <div class="line"><span>52s</span><span>3D explainer</span></div>
+      <p class="brief">A "what if" story for a longer short.</p>
+      <dl class="det"><dt>Did</dt><dd>Script, voiceover and 3D scenes, then render.</dd><dt>Tools</dt><dd>Explainer Studio 3D.</dd></dl>
+    </div>
   </div>
 
   <div class="card">
     <video controls preload="metadata" poster="samples/solar-power.jpg" src="samples/solar-power.mp4"></video>
-    <div class="meta"><h3>Solar power</h3>
-    <dl class="spec"><dt>len</dt><dd>14s</dd><dt>type</dt><dd>3D short, no audio</dd></dl>
-    <p><b>Brief</b>A silent, sound-off-friendly explainer.</p>
-    <p><b>Did</b>Numbered steps and on-screen text carry the story.</p>
-    <p><b>Tools</b>Explainer Studio 3D engine.</p></div>
+    <div class="meta">
+      <h3>Solar power</h3>
+      <div class="line"><span>14s</span><span>3D short, no audio</span></div>
+      <p class="brief">A silent, sound-off-friendly explainer.</p>
+      <dl class="det"><dt>Did</dt><dd>Numbered steps and on-screen text carry the story.</dd><dt>Tools</dt><dd>Explainer Studio 3D.</dd></dl>
+    </div>
   </div>
 
 </div>
 
-<div class="how">
+<section class="how">
   <div><h3>What I do</h3><p>Vertical edits with strong openings, clean captions and platform-ready exports. Long video cut into short clips.</p></div>
   <div><h3>How I work</h3><p>Premiere Pro and CapCut for cutting, Whisper and FFmpeg for captions and audio, plus a human check on every clip. Clear updates and deadlines are my day job (airline operations).</p></div>
   <div><h3>Gaming edits</h3><p>Available on request. Gaming samples are shared privately.</p></div>
-</div>
+</section>
 
-<div class="hire">
+<section class="hire">
   <h2>Need short-form edits? Send me a clip.</h2>
   <a class="cta" href="mailto:rnzldvd@gmail.com">rnzldvd@gmail.com</a>
-</div>
+</section>
 
 <footer>Sample and spec work | linkedin.com/in/renzl-john-david</footer>
 </div>
